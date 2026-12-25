@@ -17,3 +17,7 @@ Use DTO validation, authenticated user identity from token (never trust client u
 
 ## Visual baseline
 Stitch nine screens + v0 five references. Primary #245C42, secondary #D2FBBF, background #F5F8F3, surface #FFFFFF, text #17251D, warning #E5A23B, error #C94C4C, outline #E0E7DF, muted #738078 (use accessible foregrounds). Light theme first; no dynamic wallpaper colors.
+
+
+## B1 additions
+Spring Security Bearer JWT, BCrypt credentials, two JPA entities (users and food_batches), per-owner repositories, transactional services and DTO-only controllers. H2 file mode retained; in-memory and isolated file restart tests. See [API contract](API_CONTRACT.md). Android unchanged.

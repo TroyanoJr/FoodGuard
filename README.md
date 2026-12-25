@@ -12,3 +12,7 @@ Academic native Android application for household food inventory, expiration tra
 See `docs/IMPLEMENTATION_STATUS.md`. B0 is only the technical foundation, not the finished MVP. B1 backend and B2 frontend are pending.
 
 Design references: `docs/design/stitch/` (primary) and `docs/design/v0/` (limited approved additions). See `docs/PROJECT_SPEC.md` and `docs/ARCHITECTURE.md`.
+
+
+## B1 functional backend
+See [REST API contract](docs/API_CONTRACT.md). Run from backend/ with Java 17 and Maven Wrapper. JWT keys are ephemeral by default; re-login after a server restart. No secrets committed. B1 validation pending until the owner runs the tests.

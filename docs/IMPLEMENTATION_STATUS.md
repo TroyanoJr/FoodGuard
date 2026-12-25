@@ -36,3 +36,38 @@ No known blocking defects in B0.
 Production business functionality belongs to B1 and B2.
 
 Next batch: B1 - Complete functional backend.
+
+
+## B1 — Source applied, validation pending
+Functional backend implementation prepared: auth, food CRUD, FEFO, lifecycle, history, dashboard, monthly statistics and ownership. Tests authored, expected backend total 12. Do not mark accepted until actual Maven results, runtime and owner review are recorded. B0 remains accepted; Android unchanged. See [B1 report](reports/B1.md).
+
+
+## B1 Validation Results - 2026-12-25
+
+Status: TECHNICALLY ACCEPTED
+
+- Package application exit code: 0.
+- Maven clean verify: BUILD SUCCESS.
+- Backend validation exit code: 0.
+- Backend tests: 12/12 passed.
+- Failures: 0.
+- Errors: 0.
+- Skipped: 0.
+- FilePersistenceIntegrationTest: 1/1.
+- FoodApiIntegrationTest: 6/6.
+- FoodRulesTest: 3/3.
+- HealthIntegrationTest: 2/2.
+- Build and test duration: 51.378 seconds.
+- Main Java source files compiled: 18.
+- Live health endpoint: HTTP 200.
+- Unauthenticated inventory request: HTTP 401.
+- Persistent H2 database: verified.
+- Restart persistence integration test: passed.
+- Android B0 source unchanged.
+- Previous Android baseline: 9/9 passed.
+
+All planned B1 automated tests passed.
+No known blocking backend defects.
+Android business flows remain subject to B2/B3 validation.
+
+Next batch: B2 - Complete native Android frontend.
