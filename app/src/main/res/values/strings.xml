@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">FoodGuard</string>
+    <string name="app_subtitle">食物保鲜助手</string>
+    <string name="sys_init_title">系统初始化</string>
+
+    <string name="status_label">后端连接状态：</string>
+    <string name="status_connecting">正在连接后端服务…</string>
+    <string name="status_connected">后端服务连接成功</string>
+    <string name="status_failed">后端服务连接失败</string>
+
+    <string name="details_app_name">应用标识：%1$s</string>
+    <string name="details_status">API 状态：%1$s</string>
+    <string name="details_error_message">错误原因：%1$s</string>
+    <string name="details_endpoint">服务地址：%1$s</string>
+
+    <string name="health_retry_hint">请确认后端服务已启动，然后重试。</string>
+    <string name="btn_retry">重试</string>
+</resources>
