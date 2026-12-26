@@ -71,3 +71,22 @@ No known blocking backend defects.
 Android business flows remain subject to B2/B3 validation.
 
 Next batch: B2 - Complete native Android frontend.
+
+## B2 and B2-FIX-01 validation — 2026-12-25
+B0 commit fdf63db; B1 commit cf52163, both synchronized. B2 initial audit confirmed 19/19 Android tests; differential audit confirmed 23/23, zero failures/errors/skips, APK 20,201,270 bytes at 14:09:52; live health 200. Backend and API contract unchanged. B2-FIX-02 is a targeted owner-applied corrective package; compilation, additional tests and device acceptance are pending. Do not claim completion or update the baseline until verified.
+
+## B2/B3 Final Acceptance - 2026-12-26
+
+Status: ACCEPTED by owner. B2 and B3 functionally closed; B4 academic documentation next.
+
+Recorded evidence (not a new test execution):
+- B0/B1 accepted commits: fdf63db and cf52163. Backend 12/12 tests passed on 2026-12-25 (51.378 s); no backend changes in B2/B3.
+- B2-FIX-02: 24 payload files applied and verified on 2026-12-25; Android build exit 0 (47 s), 32/32 unit tests, 0 failures/errors/skips; emulator-5554 instrumentation 3/3 (11.223 s); APK installed and launched; HTTP health 200 without backend restart.
+- APK: app/build/outputs/apk/debug/app-debug.apk, 20,095,517 bytes, SHA-256 247AE7FA5FA315B0F555AC7EED8919F01FF2597F06C1DECB0450FABE072523A4.
+- Automated total across recorded separate runs: 47/47 (12 backend + 32 Android unit + 3 Android instrumentation).
+- Owner confirmed all 25 manual checks: A authentication 4/4; B inventory 7/7; C lifecycle 4/4; D statistics 5/5; E robustness 5/5 (150% font scale, keyboard, rotation, account isolation, error recovery). This is owner-reported acceptance, not independent screenshot evidence.
+- Known non-blocking compiler warning: FoodFormScreen.kt line 93, Condition is always true. No known blocking defects.
+- Local academic demonstration only: emulator HTTP to loopback backend; H2 persistent file; memory-only JWT; no production deployment or claims of food safety.
+- Preserve original AI prompts, responses, audit logs and real screenshots separately for the academic deliverable; this summary is not a full transcript.
+
+Next: B4 - Chinese academic report, real screenshot evidence, AI disclosure and delivery/defense preparation. No new development scope.
